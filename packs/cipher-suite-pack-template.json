@@ -1,0 +1,127 @@
+{
+ "format": "cipher-suite-pack",
+ "version": 1,
+ "name": "Example pack (replace everything)",
+ "author": "Your name",
+ "created": "2026-01-01",
+ "notes": "Delete the items you do not need. Every item has a \"type\".",
+ "items": [
+  {
+   "type": "library",
+   "year": 1553,
+   "label": "1553",
+   "name": "Example method",
+   "text": "One line about it",
+   "source": "Where you read this"
+  },
+  {
+   "type": "famous",
+   "name": "Example cipher",
+   "date": "1885",
+   "text": "ABCDE FGHIJ KLMNO",
+   "source": "Book, page or web address",
+   "status": "Unsolved",
+   "note": "Anything unclear about the transcription"
+  },
+  {
+   "type": "link",
+   "group": "Books",
+   "title": "Example book",
+   "url": "https://www.gutenberg.org/ebooks/48871",
+   "note": "Optional note"
+  },
+  {
+   "type": "method",
+   "kind": "substitution",
+   "name": "Example symbol alphabet",
+   "year": 1900,
+   "label": "About 1900",
+   "hint": "No key.",
+   "cipher": "ZYXWVUTSRQPONMLKJIHGFEDCBA"
+  },
+  {
+   "type": "method",
+   "kind": "codebook",
+   "name": "Example codebook",
+   "year": null,
+   "label": "Uncertain",
+   "hint": "Replaces whole words.",
+   "pairs": [
+    [
+     "attack",
+     "ZEBRA"
+    ],
+    [
+     "dawn",
+     "MAPLE"
+    ]
+   ]
+  },
+  {
+   "type": "recipe",
+   "name": "Example recipe",
+   "steps": [
+    {
+     "method": "Caesar",
+     "key": "3"
+    },
+    {
+     "method": "Rail fence",
+     "key": "3"
+    }
+   ]
+  },
+  {
+   "type": "helper_knowledge",
+   "keywords": [
+    "example",
+    "sample"
+   ],
+   "answer": "The answer the Helper gives when a question contains these words."
+  },
+  {
+   "type": "helper_rule",
+   "name": "Example rule",
+   "when": {
+    "charset": "letters",
+    "minLength": 30,
+    "icMax": 0.045
+   },
+   "say": "The letters are very even. A changing-alphabet cipher is likely.",
+   "try": [
+    {
+     "method": "Vigenère",
+     "keys": [
+      "KEY",
+      "CIPHER"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "keywords",
+   "words": [
+    "EXAMPLE",
+    "KEYWORD"
+   ]
+  },
+  {
+   "type": "story_questions",
+   "key": "mind",
+   "text": "What do you think was going through their mind?"
+  },
+  {
+   "type": "date",
+   "method": "Caesar",
+   "year": -50,
+   "label": "About 50 BC"
+  },
+  {
+   "type": "helper_settings",
+   "settings": {
+    "top": 5,
+    "detail": "Detailed"
+   }
+  }
+ ]
+}
